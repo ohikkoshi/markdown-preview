@@ -351,6 +351,12 @@
 			cursor: pointer;
 		}
 
+		.preview-content li input[type="checkbox"] {
+			position: absolute;
+			left: -24px;
+			top: 4px;
+		}
+
 		.preview-content input[type="checkbox"]:checked {
 			background-color: #0969da;
 			border-color: #0969da;
@@ -358,12 +364,6 @@
 			background-size: 16px;
 			background-position: center;
 			background-repeat: no-repeat;
-		}
-
-		.preview-content li input[type="checkbox"] {
-			position: absolute;
-			left: -24px;
-			top: 4px;
 		}
 
 		/* GitHub Alerts */
@@ -1089,6 +1089,11 @@ ${body}</div>\n`;
             top: 2px;
             cursor: pointer;
         }
+        li input[type="checkbox"] {
+            position: absolute;
+            left: -24px;
+            top: 4px;
+        }
         input[type="checkbox"]:checked {
             background-color: #0969da;
             border-color: #0969da;
@@ -1096,11 +1101,6 @@ ${body}</div>\n`;
             background-size: 16px;
             background-position: center;
             background-repeat: no-repeat;
-        }
-        li input[type="checkbox"] {
-            position: absolute;
-            left: -24px;
-            top: 4px;
         }
         .markdown-alert {
             padding: 8px 16px;
